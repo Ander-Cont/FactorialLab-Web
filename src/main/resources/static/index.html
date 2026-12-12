@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FactorialLab-Web: compara algoritmos iterativos, recursivos y funcionales para calcular factoriales.">
+    <title>FactorialLab | Laboratorio de algoritmos</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+</head>
+<body>
+    <header class="topbar">
+    <a class="brand" href="/" aria-label="FactorialLab, inicio">
+        <span class="brand-icon">ƒ!</span>
+        <span>Factorial<span class="brand-light">Lab</span></span>
+    </a>
+    <span class="topbar-label">LABORATORIO DE ALGORITMOS</span>
+</header>
+
+    <main class="container">
+        <section class="hero">
+            <span class="eyebrow">CONSTRUCCIÓN DE SOFTWARE · JAVA 21</span>
+            <h1>Explora el cálculo<br><span>factorial</span></h1>
+            <p class="hero-description">
+                Experimenta y compara tres enfoques de programación:
+                iterativo, recursivo y funcional.
+            </p>
+        </section>
+
+        <section class="calculator-panel" aria-labelledby="calculator-title">
+            <div class="panel-heading">
+                <div>
+                    <span class="section-label">01 / EXPERIMENTO</span>
+                    <h2 id="calculator-title">Configura tu cálculo</h2>
+                </div>
+                <span class="range-badge">Rango: 0 – 20</span>
+            </div>
+
+            <form id="calculator-form" novalidate>
+                <label for="number-input">Número entero no negativo</label>
+                <div class="input-row">
+                    <input
+                        type="number"
+                        id="number-input"
+                        name="numero"
+                        min="0"
+                        max="20"
+                        step="1"
+                        placeholder="Ej. 5"
+                        inputmode="numeric"
+                        required
+                    >
+                    <button type="submit" id="calculate-button">
+                        Calcular factorial
+                        <span aria-hidden="true">→</span>
+                    </button>
+                </div>
+                <p class="input-hint">Introduce un valor entre 0 y 20.</p>
+            </form>
+
+            <div id="feedback" class="feedback" role="status" aria-live="polite">
+                Ingresa un número para iniciar el experimento.
+            </div>
+        </section>
+
+        <section class="results-section" aria-labelledby="results-title">
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">02 / RESULTADOS</span>
+                    <h2 id="results-title">Comparación de algoritmos</h2>
+                </div>
+                <span class="result-note">Tres implementaciones · Un resultado</span>
+            </div>
+
+            <div class="results-grid">
+                <article class="result-card iterative">
+                    <div class="card-top">
+                        <span class="algorithm-number">01</span>
+                        <span class="algorithm-tag">BUCLE FOR</span>
+                    </div>
+                    <h3>Iterativo</h3>
+                    <p class="card-description">
+                        Multiplica progresivamente los valores mediante un bucle.
+                    </p>
+                    <div class="result-divider"></div>
+                    <span class="result-label">Resultado</span>
+                    <output id="iterative-result" class="result-value">—</output>
+                </article>
+
+                <article class="result-card recursive">
+                    <div class="card-top">
+                        <span class="algorithm-number">02</span>
+                        <span class="algorithm-tag">LLAMADAS</span>
+                    </div>
+                    <h3>Recursivo</h3>
+                    <p class="card-description">
+                        Resuelve el factorial mediante llamadas a sí mismo.
+                    </p>
+                    <div class="result-divider"></div>
+                    <span class="result-label">Resultado</span>
+                    <output id="recursive-result" class="result-value">—</output>
+                </article>
+
+                <article class="result-card functional">
+                    <div class="card-top">
+                        <span class="algorithm-number">03</span>
+                        <span class="algorithm-tag">LONGSTREAM</span>
+                    </div>
+                    <h3>Funcional</h3>
+                    <p class="card-description">
+                        Utiliza operaciones funcionales para reducir los valores.
+                    </p>
+                    <div class="result-divider"></div>
+                    <span class="result-label">Resultado</span>
+                    <output id="functional-result" class="result-value">—</output>
+                </article>
+            </div>
+        </section>
+
+        <section class="info-panel">
+            <div class="info-icon" aria-hidden="true">i</div>
+            <div>
+                <h3>¿Qué estamos experimentando?</h3>
+                <p>
+                    Se calcula el mismo factorial con tres estrategias diferentes.
+                    El propósito es observar sus implementaciones y comparar sus
+                    características dentro de un mismo problema.
+                </p>
+            </div>
+        </section>
+
+        <footer class="footer">
+    <div class="footer-institution">
+        <img
+            class="footer-logo"
+            src="/universidad-continental.png"
+            alt="Universidad Continental"
+        >
+        <div class="footer-institution-text">
+            <strong>Universidad Continental</strong>
+            <span>Proyecto académico · Construcción de Software</span>
+        </div>
+    </div>
+
+    <div class="footer-technology">
+        <span>FactorialLab-Web</span>
+        <span>Java 21 · Spring Boot · JUnit 5</span>
+    </div>
+</footer>
+    </main>
+</body>
+</html>
